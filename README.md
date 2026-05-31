@@ -51,6 +51,18 @@ This repository provides a complete software framework for controlling and simul
 
 The Unitree D1-550 is a 6-DOF (Degrees of Freedom) collaborative robotic arm designed for precision manipulation tasks.
 
+### Official Resources
+
+**📚 Unitree Documentation Center**: [宇树科技 文档中心](https://support.unitree.com/home/en/developer/D1Arm_services)
+
+**Available Downloads:**
+- **Gripper Version**: [Download](https://oss-global-cdn.unitree.com/static/90b2525be5d84531ab9814f48b2f86a7.zip) - With controllable 2-finger gripper
+- **Grip-free Version**: [Download](https://oss-global-cdn.unitree.com/static/02c95ece8e354143b874a3c963241467.zip) - Fixed end effector for simulation
+- **STEP Model**: [Simplified Model](https://support.unitree.com/home/en/developer/D1Arm_services) - CAD files
+- **D1-550 STEP**: [D1-550 STEP](https://support.unitree.com/home/en/developer/D1Arm_services) - Complete mechanical design
+- **D1-550 URDF**: [D1-550 URDF](https://support.unitree.com/home/en/developer/D1Arm_services) - Robot description files
+- **Open Source Files**: [D1-550 gripper open source files](https://support.unitree.com/home/en/developer/D1Arm_services) - Gripper design files
+
 ### Joint Configuration
 
 ![Joint Angles](D1-Ang.jpg)
